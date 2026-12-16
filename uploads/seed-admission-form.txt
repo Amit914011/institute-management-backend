@@ -1,0 +1,6 @@
+Admission Form (sample file)
+
+Student name:
+Parent name:
+Class:
+Phone:

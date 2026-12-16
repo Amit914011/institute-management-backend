@@ -1,0 +1,3 @@
+Exam Time Table (sample file)
+
+See Exams section in the student panel for live dates.
